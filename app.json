@@ -1,17 +1,21 @@
+
 {
   "expo": {
-    "name": "quiet-blue-candies-nivel-2",
-    "slug": "snack-8383a2c5-d17f-4b0a-92d6-4ebbcb1b18b3",
+    "name": "EL SARCO HATS",
+    "slug": "el-sarco-hats",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "elsarcohats",
+    "userInterfaceStyle": "dark",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.elsarcohats.app"
     },
     "android": {
+      "package": "com.elsarcohats.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#000000",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,6 +23,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
     }
   }
 }
