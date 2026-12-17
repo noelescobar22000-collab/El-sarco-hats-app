@@ -7,7 +7,7 @@
     "orientation": "portrait",
     "scheme": "elsarcohats",
     "userInterfaceStyle": "dark",
-    "icon": "./assets/icon.png",
+    "icon": "./icon.png",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.elsarcohats.app"
